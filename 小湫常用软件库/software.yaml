@@ -14,6 +14,28 @@ categories:
 - 常用工具
 - 外设工具
 - Agent
+sites:
+- host: im.qq.com
+  mode: browser
+- host: yy.com
+  mode: browser
+- host: workbuddy.cn
+  mode: browser
+- host: 123pan.com
+  mode: browser
+- host: wegame.com.cn
+  mode: browser
+- host: pan.quark.cn
+  mode: api
+  url: https://pan.quark.cn/api/client_version
+  prefer: guanwang
+  ext: .exe
+- host: huya.com
+  mode: direct
+  url: https://download.huya.com/huya_pc_w_package/HuyaMiniLoader.exe
+- host: maicong.cn
+  mode: direct
+  url: https://cdn.mchose.com.cn/MCHOSE_HUB_installer.zip
 apps:
 - id: wechat
   name: 微信
