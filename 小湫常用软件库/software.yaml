@@ -1,0 +1,182 @@
+defaults:
+  concurrency: 3
+  timeout: 20
+  cache_ttl_hours: 24
+  github_proxy: https://gh-proxy.com/
+  remote_config: ''
+  use_headless_browser: true
+  download_dir: ''
+  font: ''
+  repo_url: ''
+categories:
+- 社交通讯
+- 游戏平台
+- 常用工具
+- 外设工具
+- Agent
+apps:
+- id: wechat
+  name: 微信
+  category: 社交通讯
+  homepage: https://weixin.qq.com/
+  description: 聊天、支付、公众号与小程序
+  priority: 1
+- id: qq
+  name: QQ
+  category: 社交通讯
+  homepage: https://im.qq.com/
+  description: 即时通讯与群聊，支持大文件传输
+  priority: 2
+- id: yy
+  name: YY语音
+  category: 社交通讯
+  homepage: https://www.yy.com/web/pcyy_download/
+  description: 语音开黑与直播，支持多人语音频道
+  priority: 3
+- id: kook
+  name: KOOK
+  category: 社交通讯
+  homepage: https://www.kookapp.cn/
+  match: Kook_PC
+  description: 语音频道与社区服务器，游戏开黑常用
+  priority: 4
+- id: wegame
+  name: WeGame
+  category: 游戏平台
+  homepage: https://www.wegame.com.cn/
+  description: 腾讯游戏平台，含下载加速与游戏社区
+  priority: 5
+- id: steam
+  name: Steam
+  category: 游戏平台
+  homepage: https://store.steampowered.com/about/
+  description: PC 游戏商店与游戏库，支持云存档与创意工坊
+  priority: 6
+- id: uuyc
+  name: UU远程
+  category: 常用工具
+  homepage: https://uuyc.163.com/download/
+  logo: assets/logos/uuyc.png
+  description: 网易出品的远程控制，支持 4K 144 帧串流
+  tag: 免费
+  priority: 7
+- id: todesk
+  name: ToDesk
+  category: 常用工具
+  homepage: https://www.todesk.com/download.html
+  description: 远程桌面控制，支持文件传输与多屏
+  priority: 8
+- id: netease-music
+  name: 网易云音乐
+  category: 常用工具
+  homepage: https://music.163.com/
+  description: 音乐播放与歌单推荐，支持无损音质
+  tag: 免费
+  priority: 9
+  downloads:
+  - https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.43.205627_64.exe
+  - https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.43.205627_32.exe
+- id: huya
+  name: 虎牙直播
+  category: 常用工具
+  homepage: https://www.huya.com/download/
+  description: 游戏直播客户端，支持弹幕与录屏
+  tag: 免费
+  priority: 10
+- id: quark
+  name: 夸克网盘
+  category: 常用工具
+  homepage: https://pan.quark.cn/download
+  description: 阿里系网盘，支持离线下载与多端同步
+  tag: 免费
+  priority: 17
+- id: baidu-netdisk
+  name: 百度网盘
+  category: 常用工具
+  homepage: https://pan.baidu.com/disk/cmsdata?clienttype=0&web=1
+  description: 资源生态最大的网盘，分享链接随处可见
+  tag: 免费
+  priority: 18
+- id: pan123
+  name: 123云盘
+  category: 常用工具
+  homepage: https://www.123pan.com/
+  description: 不限速的免费网盘，直链下载体验好
+  tag: 免费
+  priority: 19
+- id: oppo-connect
+  name: OPPO 互联
+  category: 常用工具
+  homepage: https://connect.oppo.com/#/pc
+  description: 手机与电脑互传文件、投屏与跨屏协同
+  tag: 免费
+  priority: 20
+- id: mumu
+  name: MuMu模拟器
+  category: 常用工具
+  homepage: https://mumu.163.com/
+  description: 网易安卓模拟器，手游大屏畅玩
+  tag: 免费
+  priority: 21
+  downloads:
+  - https://a11.gdl.netease.com/MuMu_6.0.6_nochannel-mumu12_zh-Hans_1794395406.exe
+- id: mchose
+  name: 迈从官方驱动
+  category: 外设工具
+  homepage: https://www.maicong.cn/support/hub
+  match: HUB
+  description: 迈从 MCHOSE 外设驱动，键鼠耳机灯效与宏配置
+  priority: 11
+- id: ghub
+  name: 罗技 G HUB
+  category: 外设工具
+  homepage: https://www.logitechg.com/zh-cn/innovation/g-hub.html
+  description: 罗技键鼠、耳机灯效与宏配置，支持板载配置写入
+  priority: 12
+- id: edifier
+  name: 漫步者
+  category: 外设工具
+  homepage: https://cnweb.edifier.com/driver.html
+  description: 漫步者音箱与耳机官方客户端、驱动下载
+  priority: 13
+- id: dsh
+  name: DeepSeek Harness
+  category: Agent
+  homepage: https://www.deepseek.com/harness/
+  description: DeepSeek 官方 Agent 桌面端，能力靠插件扩展
+  tag: 开源
+  priority: 14
+- id: workbuddy
+  name: WorkBuddy
+  category: Agent
+  homepage: https://www.workbuddy.cn/
+  description: 桌面 AI 工程助手，直接读写本机文件与运行命令
+  priority: 15
+- id: marvis
+  name: Marvis
+  category: Agent
+  homepage: https://marvis.qq.com/
+  description: 腾讯 AI 管家，一句话改系统设置、整理本地文件
+  priority: 16
+github:
+- id: pavise
+  name: 帕维斯 Pavise
+  repo: dulaiduwang003/Pavise-Game
+  tag: 开源
+  match: .exe
+  description: 游戏资源调度与后台优化，退局自动恢复
+- id: batteryhub
+  name: 外设电量 BatteryHub
+  repo: ferloom/Wireless-Device-Battery-Monitor
+  tag: 开源
+  description: 任务栏看全鼠标耳机键盘电量
+- id: gezi
+  name: 鸽子下载 GeZi
+  repo: huaotem-bot/GeZi-downloader
+  tag: 开源
+  description: 网盘链接免转存，直链多线程下载
+- id: argus
+  name: Argus
+  repo: Ray-lea/Argus
+  tag: 开源
+  description: 现代 Windows 任务管理器，查看进程、性能、服务与启动项
