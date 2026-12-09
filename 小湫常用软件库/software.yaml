@@ -180,6 +180,13 @@ apps:
   homepage: https://marvis.qq.com/
   description: 腾讯 AI 管家，一句话改系统设置、整理本地文件
   priority: 16
+- id: bilibili
+  name: 哔哩哔哩
+  category: 常用工具
+  homepage: https://app.bilibili.com/
+  description: B站桌面客户端，看视频、直播与番剧
+  tag: 免费
+  priority: 22
 github:
 - id: pavise
   name: 帕维斯 Pavise
