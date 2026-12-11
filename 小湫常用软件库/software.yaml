@@ -202,3 +202,9 @@ github:
   repo: Ray-lea/Argus
   tag: 开源
   description: 现代 Windows 任务管理器，查看进程、性能、服务与启动项
+- id: puretune
+  name: PureTune
+  repo: i-han9/PureTune
+  tag: 开源
+  match: .exe
+  description: 轻量 Windows 原生音乐播放器，.NET 10 WPF + BASS
