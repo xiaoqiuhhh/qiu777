@@ -208,3 +208,9 @@ github:
   tag: 开源
   match: .exe
   description: 轻量 Windows 原生音乐播放器，.NET 10 WPF + BASS
+- id: arke
+  name: Arke
+  repo: Koimsurai/Arke
+  tag: 开源
+  match: .exe
+  description: Rust + GPU 渲染的 Windows 文件管理器，大目录秒开
