@@ -214,3 +214,15 @@ github:
   tag: 开源
   match: .exe
   description: Rust + GPU 渲染的 Windows 文件管理器，大目录秒开
+- id: bcuninstaller
+  name: BCUninstaller
+  repo: BCUninstaller/Bulk-Crap-Uninstaller
+  tag: 开源
+  match: .exe
+  description: 批量卸载与残留清理工具，支持静默卸载
+- id: rid
+  name: RID Uninstaller
+  repo: Buggo404/RID-Uninstaller
+  tag: 开源
+  match: .exe
+  description: 卸载后清理残留并标注依据，删除可隔离区还原
